@@ -1,7 +1,7 @@
 # Logo Mana Group, «Il cubo è la M» (B3): scheda tecnica
 
 Data: 13 dicembre 2026. Stato: **scelto da Lorenzo il 13/12**, non ancora nel sito.
-Simbolo e firma classica disegnati da Codex (gpt-6.3-astra); firma «cubo + ana», controllo, esportazioni e scheda di Claude.
+Disegnato da Codex (gpt-6.3-astra); controllo, esportazioni e scheda di Claude.
 Originali, con una nota per file (brief, comandi, controlli): vault `mana-brain`, `raw/design/2026-12-13-logo-rubik-b3-*`.
 
 Questa scheda serve a mettere il logo nel sito senza sbagliare. Ogni misura viene dai file SVG di questa cartella: se la scheda e un file non coincidono, vale il file.
@@ -52,29 +52,14 @@ La M resta arancione anche sul fondo nero; sul nero le tessere diventano bianche
 
 Nel sito il logo va messo come SVG (`svg/mana-logo-trasparente.svg` o `mana-logo-chiaro.svg`). Non va riscritto in HTML con il font: la crenatura è disegnata a mano.
 
-## 3b. Firma «cubo + ana» (scelta da Lorenzo il 13/12)
+## 3b. Firma «cubo + ana»: provata e messa da parte
 
-Il cubo fa da M di «Mana»: si legge cubo + «ana». La **M arancione** dentro il cubo è alta quanto la M maiuscola di «Mana» scritto in Figtree, e «ana» resta piccola, all'altezza delle minuscole. Così si capisce che è una M grande. Il cubo diventa grande e sporge sopra e sotto la riga, come una lettera iniziale. «GROUP» sta sotto «ana».
-
-| Voce | Valore (millesimi di em, Figtree 700) |
-|---|---|
-| M arancione | dalla linea di base all'altezza della maiuscola, 700; il piede a punta scende di 8 sotto la linea |
-| «ana» | altezza della x, 500; Figtree Bold 700, crenatura a–n −30, n–a −12 |
-| Rapporto M / «ana» | 1,40, lo stesso di «Mana» scritto in Figtree |
-| Cubo intero | circa 1214 di altezza: 342 sopra la maiuscola e 172 sotto la linea di base |
-| Spazio fra la M arancione e la «a» | 62, come fra M e a in «Mana» (spalla destra della M 76 + spalla della a 30 − crenatura 44) |
-| «GROUP» | Figtree SemiBold 600 al 28% di «ana», spaziatura +320, centrato sotto «ana», linea di base 328 sotto quella di «ana» |
-
-- **File:** `svg/mana-firma-cubo-ana-{chiaro,scuro,trasparente}.svg` e `png/mana-firma-cubo-ana-*.png`.
-- **Prove scartate:** le prove precedenti non sono in questo kit. Erano tre disposizioni con il cubo piccolo, il cubo alto come la maiuscola (esatto, +5%, +15%) e la M grande con GROUP sotto tutta la parola. Sono nel vault, in `raw/design/2026-12-13-logo-rubik-b3-firma-*`.
-
-Quando usarla: la firma classica (sezione 3) dice il nome per intero, quindi è più chiara per chi non conosce Mana, per esempio nei documenti e al primo contatto. La firma «cubo + ana» è il marchio, e va dove Mana è già riconosciuta: sito e social.
+Il 13/12 abbiamo provato a far diventare il cubo la M di «Mana», cioè cubo + «ana», in più versioni: l'ultima aveva la M arancione alta come la M maiuscola e GROUP sotto «ana». Lo stesso giorno Lorenzo ha deciso di tenere per ora la firma classica della sezione 3, senza sostituire la M. Le prove sono nel vault, in `raw/design/2026-12-13-logo-rubik-b3-firma-*`, se si vuole riprenderle.
 
 ## 4. Misure minime
 
 - **Simbolo:** 24 px di lato con il disegno normale. Sotto i 24 px si usano i favicon disegnati a pixel: `favicon/favicon-16.*` per 16 px e `favicon/favicon.svg` / `favicon-32.png` per 32 px.
 - **Logo orizzontale:** 120 px di larghezza (sotto, «GROUP» non si legge più).
-- **Firma «cubo + ana»:** 140 px di larghezza; sotto i 140 px si usa solo il simbolo.
 
 ## 5. Cosa non fare
 
@@ -95,7 +80,6 @@ Quando usarla: la firma classica (sezione 3) dice il nome per intero, quindi è 
 | `svg/mana-simbolo-scuro.svg` | simbolo su nero |
 | `svg/mana-simbolo-mono-nero.svg` / `-mono-bianco.svg` | a un colore: timbri, incisioni, documenti in bianco e nero |
 | `svg/mana-logo-chiaro.svg` / `-scuro.svg` / `-trasparente.svg` | logo orizzontale |
-| `svg/mana-firma-cubo-ana-*.svg`, `png/mana-firma-cubo-ana-*.png` | firma «cubo + ana» (sezione 3b) |
 | `svg/mana-icona-app.svg` | icona su quadrato bianco con angoli r 112 su 512 |
 | `svg/mana-profilo.svg`, `png/mana-profilo-1024.png`, `-400.png` | foto profilo (LinkedIn, Instagram): progettata per il ritaglio circolare |
 | `favicon/favicon.svg` | favicon vettoriale (griglia 32 px) |
