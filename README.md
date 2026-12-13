@@ -22,7 +22,7 @@ Un cubo di Rubik 2×2 in assonometria: quattro tessere nere sopra e una sola M a
 - `svg/`: simbolo (chiaro, scuro, trasparente, a un colore nero e bianco), logo orizzontale, icona app, foto profilo
 - `png/`: le stesse versioni in PNG grandi e l'anteprima social 1200 × 630
 - `favicon/`: `favicon.svg`, `favicon.ico`, PNG 16/32/48 disegnati a pixel, `apple-touch-icon.png`, icone 192/512 e maskable per il manifest
-- `firma-cubo-m/`: tre prove in cui il cubo diventa la M di «Mana» (cubo + «ana»), e in `maiuscola/` il cubo alto come la M maiuscola di Figtree (esatto, +5%, +15%), da scegliere
+- `firma-cubo-m/`: tre prove in cui il cubo diventa la M di «Mana» (cubo + «ana»), e in `maiuscola/` il cubo alto come la M maiuscola di Figtree (esatto, +5%, +15%), e in `m-grande/` la M arancione alta come una maiuscola, da scegliere
 
 I colori, il carattere (Space Grotesk) e le regole qui sotto valgono per il kit precedente: il nuovo logo usa Figtree, il carattere del sito.
 

@@ -81,6 +81,23 @@ Richiesta di Lorenzo: il cubo deve fare la M maiuscola, cioè stare a «ana» co
 
 Cosa si vede: nella versione esatta il cubo è alto quanto la M, eppure sembra più piccolo. Il motivo è che l'occhio legge come lettera la M arancione, non il cubo intero. La M arancione occupa circa il 58% dell'altezza del cubo (413 su 712), quindi è più bassa di «ana» (500). Con +5% la differenza si vede appena; con +15% il cubo comincia a pesare quanto «ana». Per una M arancione davvero «maiuscola» bisognerebbe ridisegnare il simbolo con le facce più alte, cioè cambiare il logo e non solo la firma.
 
+### 3d. La M arancione grande come una maiuscola (prova del 13/12, la più vicina alla richiesta)
+
+Richiesta di Lorenzo: «Deve essere tipo risultare con una M grande e la N, ANA piccola». Qui è **la M arancione**, non il cubo intero, a stare a «ana» come la M maiuscola di Figtree sta a «ana».
+
+| Voce | Valore (millesimi di em, Figtree 700) |
+|---|---|
+| M arancione | dalla linea di base a 700; il piede a punta scende di 8 sotto la linea |
+| «ana» | alta 500 (altezza della x), Figtree 700, crenatura a–n −30, n–a −12 |
+| Rapporto M / «ana» | 1,40, come in «Mana» scritto in Figtree |
+| Cubo intero | circa 1214 di altezza: 342 sopra la maiuscola, 172 sotto la linea di base. È 1,7 volte il cubo della sezione 3c |
+| Spazio fra M arancione e «a» | 62, come fra M e a in «Mana» |
+| «GROUP» | Figtree 600 al 28%, spaziatura +320. Due posizioni: sotto «ana» (`group-ana`) o centrato sotto tutta la parola, sotto il cubo (`group-tutto`) |
+
+File: `firma-cubo-m/m-grande/mana-firma-mgrande-group-{ana,tutto}-{chiaro,scuro,trasparente}.svg/.png`.
+
+Così si legge «Mana» con la M grande, anche a 120 px. Il cubo sporge sopra e sotto la riga come una lettera iniziale.
+
 ## 4. Misure minime
 
 - **Simbolo:** 24 px di lato con il disegno normale. Sotto i 24 px si usano i favicon disegnati a pixel: `favicon/favicon-16.*` per 16 px e `favicon/favicon.svg` / `favicon-32.png` per 32 px.
@@ -117,6 +134,7 @@ Cosa si vede: nella versione esatta il cubo è alto quanto la M, eppure sembra p
 | `png/*-1024.png`, `png/*-2452.png` | PNG grandi per documenti e presentazioni |
 | `firma-cubo-m/mana-firma-m-{1,2,3}-{chiaro,scuro,trasparente}.svg/.png` | firma «cubo + ana», in prova (sezione 3b) |
 | `firma-cubo-m/maiuscola/mana-firma-maiuscola-{esatta,ottica,ottica-forte}-{chiaro,scuro,trasparente}.svg/.png` | il cubo come M maiuscola, in prova (sezione 3c) |
+| `firma-cubo-m/m-grande/mana-firma-mgrande-group-{ana,tutto}-{chiaro,scuro,trasparente}.svg/.png` | la M arancione grande come una maiuscola, in prova (sezione 3d) |
 
 Nel `<head>` del sito:
 
