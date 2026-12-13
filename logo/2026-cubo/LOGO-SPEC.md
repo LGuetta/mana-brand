@@ -1,7 +1,7 @@
 # Logo Mana Group, «Il cubo è la M» (B3): scheda tecnica
 
 Data: 13 dicembre 2026. Stato: **scelto da Lorenzo il 13/12**, non ancora nel sito.
-Disegnato da Codex (gpt-6.3-astra); controllo, esportazioni e scheda di Claude.
+Simbolo e firma classica disegnati da Codex (gpt-6.3-astra); firma «cubo + ana», controllo, esportazioni e scheda di Claude.
 Originali, con una nota per file (brief, comandi, controlli): vault `mana-brain`, `raw/design/2026-12-13-logo-rubik-b3-*`.
 
 Questa scheda serve a mettere il logo nel sito senza sbagliare. Ogni misura viene dai file SVG di questa cartella: se la scheda e un file non coincidono, vale il file.
@@ -52,56 +52,29 @@ La M resta arancione anche sul fondo nero; sul nero le tessere diventano bianche
 
 Nel sito il logo va messo come SVG (`svg/mana-logo-trasparente.svg` o `mana-logo-chiaro.svg`). Non va riscritto in HTML con il font: la crenatura è disegnata a mano.
 
-## 3b. Firma «cubo + ana» (prova, da scegliere)
+## 3b. Firma «cubo + ana» (scelta da Lorenzo il 13/12)
 
-Idea di Lorenzo del 13/12: il cubo diventa la M di «Mana», e il nome si legge cubo + «ana». Ci sono tre disposizioni, tutte in `firma-cubo-m/` (SVG chiaro, scuro e trasparente, più i PNG). Le misure sono in millesimi di em di Figtree, con un'escursione di 12 sotto la linea di base.
-
-| Disposizione | Costruzione | A 400 px | A 120 px |
-|---|---|---|---|
-| **1, solo nome** | cubo alto come la M maiuscola (700), spazio cubo–a 46; «ana» Figtree 700, crenatura a–n −30, n–a −12 | si legge «Mana» | un po' ambigua |
-| **2, firma completa** (consigliata da Codex) | come la 1; «GROUP» al 28%, spaziatura +320, centrato sotto tutto il nome | si legge «Mana» subito | la migliore delle tre |
-| **3, iniziale grande** | cubo alto 875 (25% più della M), spazio 40; «GROUP» al 30%, spaziatura +400, sotto «ana» | forte, ma più ambigua | si legge «simbolo + ana» |
-
-Il mio parere: la 2 è la più riuscita. Chi non conosce Mana la legge comunque meglio nella firma classica, dove il nome è scritto per intero. Può servire tenerle tutte e due: la classica dove il nome deve essere chiaro (documenti, prima volta), «cubo + ana» dove il marchio è già conosciuto (sito, social). Non è ancora una scelta.
-
-### 3c. Il cubo come M maiuscola (prova del 13/12, da scegliere)
-
-Richiesta di Lorenzo: il cubo deve fare la M maiuscola, cioè stare a «ana» come la M di Figtree sta a «ana» nella parola «Mana». La base è la firma 2, con «GROUP» centrato sotto. Le misure vengono dal file del carattere: Figtree 700 ha l'altezza delle maiuscole a 700 e l'altezza della x a 500, quindi il rapporto è 1,40.
-
-| Versione | Cubo sopra la linea di base | Punta sotto la linea | File |
-|---|---|---|---|
-| Esatta | 700 (come la M) | 12 | `firma-cubo-m/maiuscola/mana-firma-maiuscola-esatta-*` |
-| Ottica +5% | 735 | 12,6 | `…-ottica-*` |
-| Ottica +15% | 805 | 13,8 | `…-ottica-forte-*` |
-
-- **Spazio cubo–a:** 62, uguale a M–a in «Mana»: spalla destra della M 76, più spalla della a 30, meno la crenatura 44.
-- **«ana»:** Figtree 700, con crenatura a–n −30 e n–a −12.
-- **«GROUP»:** Figtree 600 al 28%, spaziatura +320, centrato sotto tutta la parola.
-- **Punta in basso:** il cubo ha una punta in basso, che scende un poco sotto la linea di base come la punta di una V o la pancia di una «o». Se fosse appoggiata esattamente sulla linea, il cubo sembrerebbe sollevato.
-
-Cosa si vede: nella versione esatta il cubo è alto quanto la M, eppure sembra più piccolo. Il motivo è che l'occhio legge come lettera la M arancione, non il cubo intero. La M arancione occupa circa il 58% dell'altezza del cubo (413 su 712), quindi è più bassa di «ana» (500). Con +5% la differenza si vede appena; con +15% il cubo comincia a pesare quanto «ana». Per una M arancione davvero «maiuscola» bisognerebbe ridisegnare il simbolo con le facce più alte, cioè cambiare il logo e non solo la firma.
-
-### 3d. La M arancione grande come una maiuscola (prova del 13/12, la più vicina alla richiesta)
-
-Richiesta di Lorenzo: «Deve essere tipo risultare con una M grande e la N, ANA piccola». Qui è **la M arancione**, non il cubo intero, a stare a «ana» come la M maiuscola di Figtree sta a «ana».
+Il cubo fa da M di «Mana»: si legge cubo + «ana». La **M arancione** dentro il cubo è alta quanto la M maiuscola di «Mana» scritto in Figtree, e «ana» resta piccola, all'altezza delle minuscole. Così si capisce che è una M grande. Il cubo diventa grande e sporge sopra e sotto la riga, come una lettera iniziale. «GROUP» sta sotto «ana».
 
 | Voce | Valore (millesimi di em, Figtree 700) |
 |---|---|
-| M arancione | dalla linea di base a 700; il piede a punta scende di 8 sotto la linea |
-| «ana» | alta 500 (altezza della x), Figtree 700, crenatura a–n −30, n–a −12 |
-| Rapporto M / «ana» | 1,40, come in «Mana» scritto in Figtree |
-| Cubo intero | circa 1214 di altezza: 342 sopra la maiuscola, 172 sotto la linea di base. È 1,7 volte il cubo della sezione 3c |
-| Spazio fra M arancione e «a» | 62, come fra M e a in «Mana» |
-| «GROUP» | Figtree 600 al 28%, spaziatura +320. Due posizioni: sotto «ana» (`group-ana`) o centrato sotto tutta la parola, sotto il cubo (`group-tutto`) |
+| M arancione | dalla linea di base all'altezza della maiuscola, 700; il piede a punta scende di 8 sotto la linea |
+| «ana» | altezza della x, 500; Figtree Bold 700, crenatura a–n −30, n–a −12 |
+| Rapporto M / «ana» | 1,40, lo stesso di «Mana» scritto in Figtree |
+| Cubo intero | circa 1214 di altezza: 342 sopra la maiuscola e 172 sotto la linea di base |
+| Spazio fra la M arancione e la «a» | 62, come fra M e a in «Mana» (spalla destra della M 76 + spalla della a 30 − crenatura 44) |
+| «GROUP» | Figtree SemiBold 600 al 28% di «ana», spaziatura +320, centrato sotto «ana», linea di base 328 sotto quella di «ana» |
 
-File: `firma-cubo-m/m-grande/mana-firma-mgrande-group-{ana,tutto}-{chiaro,scuro,trasparente}.svg/.png`.
+- **File:** `svg/mana-firma-cubo-ana-{chiaro,scuro,trasparente}.svg` e `png/mana-firma-cubo-ana-*.png`.
+- **Prove scartate:** le prove precedenti non sono in questo kit. Erano tre disposizioni con il cubo piccolo, il cubo alto come la maiuscola (esatto, +5%, +15%) e la M grande con GROUP sotto tutta la parola. Sono nel vault, in `raw/design/2026-12-13-logo-rubik-b3-firma-*`.
 
-Così si legge «Mana» con la M grande, anche a 120 px. Il cubo sporge sopra e sotto la riga come una lettera iniziale.
+Quando usarla: la firma classica (sezione 3) dice il nome per intero, quindi è più chiara per chi non conosce Mana, per esempio nei documenti e al primo contatto. La firma «cubo + ana» è il marchio, e va dove Mana è già riconosciuta: sito e social.
 
 ## 4. Misure minime
 
 - **Simbolo:** 24 px di lato con il disegno normale. Sotto i 24 px si usano i favicon disegnati a pixel: `favicon/favicon-16.*` per 16 px e `favicon/favicon.svg` / `favicon-32.png` per 32 px.
 - **Logo orizzontale:** 120 px di larghezza (sotto, «GROUP» non si legge più).
+- **Firma «cubo + ana»:** 140 px di larghezza; sotto i 140 px si usa solo il simbolo.
 
 ## 5. Cosa non fare
 
@@ -122,6 +95,7 @@ Così si legge «Mana» con la M grande, anche a 120 px. Il cubo sporge sopra e 
 | `svg/mana-simbolo-scuro.svg` | simbolo su nero |
 | `svg/mana-simbolo-mono-nero.svg` / `-mono-bianco.svg` | a un colore: timbri, incisioni, documenti in bianco e nero |
 | `svg/mana-logo-chiaro.svg` / `-scuro.svg` / `-trasparente.svg` | logo orizzontale |
+| `svg/mana-firma-cubo-ana-*.svg`, `png/mana-firma-cubo-ana-*.png` | firma «cubo + ana» (sezione 3b) |
 | `svg/mana-icona-app.svg` | icona su quadrato bianco con angoli r 112 su 512 |
 | `svg/mana-profilo.svg`, `png/mana-profilo-1024.png`, `-400.png` | foto profilo (LinkedIn, Instagram): progettata per il ritaglio circolare |
 | `favicon/favicon.svg` | favicon vettoriale (griglia 32 px) |
@@ -132,9 +106,6 @@ Così si legge «Mana» con la M grande, anche a 120 px. Il cubo sporge sopra e 
 | `favicon/icon-maskable-512.png` | manifest web (`purpose: maskable`), simbolo all'86% |
 | `png/mana-anteprima-social-1200x630.png` | anteprima quando si condivide un link (og:image), logo su avorio |
 | `png/*-1024.png`, `png/*-2452.png` | PNG grandi per documenti e presentazioni |
-| `firma-cubo-m/mana-firma-m-{1,2,3}-{chiaro,scuro,trasparente}.svg/.png` | firma «cubo + ana», in prova (sezione 3b) |
-| `firma-cubo-m/maiuscola/mana-firma-maiuscola-{esatta,ottica,ottica-forte}-{chiaro,scuro,trasparente}.svg/.png` | il cubo come M maiuscola, in prova (sezione 3c) |
-| `firma-cubo-m/m-grande/mana-firma-mgrande-group-{ana,tutto}-{chiaro,scuro,trasparente}.svg/.png` | la M arancione grande come una maiuscola, in prova (sezione 3d) |
 
 Nel `<head>` del sito:
 

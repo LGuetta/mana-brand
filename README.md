@@ -19,10 +19,9 @@ Logo, icone, colori e grafiche di Mana ([managroup.ai](https://managroup.ai)), i
 
 Un cubo di Rubik 2×2 in assonometria: quattro tessere nere sopra e una sola M arancione `#FF5A1F` sulle due facce davanti. Scelto da Lorenzo il 13 dicembre 2026, non ancora nel sito. Le misure, i colori, la firma in Figtree, le misure minime, cosa non fare e la posa finale del cubo 3D del sito sono in [`logo/2026-cubo/LOGO-SPEC.md`](logo/2026-cubo/LOGO-SPEC.md).
 
-- `svg/`: simbolo (chiaro, scuro, trasparente, a un colore nero e bianco), logo orizzontale, icona app, foto profilo
+- `svg/`: simbolo (chiaro, scuro, trasparente, a un colore nero e bianco), logo orizzontale, firma «cubo + ana» (la M arancione del cubo fa da M maiuscola di «Mana»), icona app, foto profilo
 - `png/`: le stesse versioni in PNG grandi e l'anteprima social 1200 × 630
 - `favicon/`: `favicon.svg`, `favicon.ico`, PNG 16/32/48 disegnati a pixel, `apple-touch-icon.png`, icone 192/512 e maskable per il manifest
-- `firma-cubo-m/`: tre prove in cui il cubo diventa la M di «Mana» (cubo + «ana»), e in `maiuscola/` il cubo alto come la M maiuscola di Figtree (esatto, +5%, +15%), e in `m-grande/` la M arancione alta come una maiuscola, da scegliere
 
 I colori, il carattere (Space Grotesk) e le regole qui sotto valgono per il kit precedente: il nuovo logo usa Figtree, il carattere del sito.
 
