@@ -1,95 +1,86 @@
-# Logo Mana Group, «Il cubo è la M» (B3): scheda tecnica
+# Logo Mana Group, cubo 3×3 dal cubo del sito: scheda tecnica
 
-Data: 13 dicembre 2026. Stato: **scelto da Lorenzo il 13/12**, non ancora nel sito.
-Disegnato da Codex (gpt-6.3-astra); controllo, esportazioni e scheda di Claude.
-Originali, con una nota per file (brief, comandi, controlli): vault `mana-brain`, `raw/design/2026-12-13-logo-rubik-b3-*`.
+Data: 13 dicembre 2026. Stato: **scelto da Lorenzo il 13/12** («M sulle facce, fuga 4,5%»). Sostituisce B3, il cubo 2×2. Non è ancora nel sito.
+Il simbolo è il cubo 3D del sito visto nella posa finale, senza luci. È disegnato da Claude con le misure di `lib/cubo-lacca.ts` e `lib/logo-cubo.ts`. La firma «Mana / GROUP» e i favicon a pixel sono di Codex (gpt-6.3-astra).
+Originali, con una nota per file: vault `mana-brain`, `raw/design/2026-12-13-logo-rubik-b5-*` (kit) e `2026-12-13-logo-rubik-b4-fedele-*` (render e scena).
 
-Questa scheda serve a mettere il logo nel sito senza sbagliare. Ogni misura viene dai file SVG di questa cartella: se la scheda e un file non coincidono, vale il file.
+Regola che non si cambia: **il logo è quello che il cubo del sito sa mostrare.** 27 cubetti uguali, una piastra per faccia, nessuna colonna più larga delle altre. Se la scheda e un file non coincidono, vale il file.
 
 ---
 
 ## 1. Il simbolo
 
-Un cubo di Rubik 2×2 visto in assonometria isometrica:
-- in alto quattro tessere nere;
-- sulle due facce davanti una sola M arancione, piegata sullo spigolo;
-- sotto la M, le due tessere nere dell'angolo basso.
+Un cubo di Rubik 3×3×3 visto lungo la diagonale (assonometria isometrica):
+- sopra, nove tessere nere;
+- sulle due facce davanti, la M arancione: le spalle sono la fila in alto delle due facce e si incontrano a V sullo spigolo; le aste sono la colonna esterna di ogni faccia, alta quanto tutta la faccia;
+- sotto la V, 2 × 2 tessere nere per faccia (otto in tutto).
 
-Le fughe tra i pezzi sono il colore del fondo (bianco, o avorio sul sito).
+Le fughe tra le piastre hanno il colore del fondo.
 
 | Voce | Valore |
 |---|---|
-| Proiezione | isometrica, assi a 30°, 90° e 150° |
-| Matrice | 512 × 512 px |
-| Fuga (u) | 12√3 ≈ 20,785 px, uguale in ogni direzione, misurata perpendicolare ai bordi |
-| Lato di una tessera superiore | 78 px |
-| Apertura della V della M | 120° |
-| Asta verticale della M | 3,375 u (allargata di 1/8 di u verso l'esterno, per dare peso in piccolo) |
-| Spalle della M | a 30° |
-| Centro ottico | la griglia scende di 4,5 px nella matrice 512 per bilanciare il nero in alto |
-| Margine nel file | almeno 1/8 del lato su ogni lato (regge il ritaglio circolare) |
+| Griglia | 3 × 3 × 3 cubetti uguali, passo 1 |
+| Piastra | 0,955 del passo, angoli di raggio 0,079 (il raggio di `geoPiastra` in proporzione) |
+| Fuga | 4,5% del passo, uguale ovunque: è la fuga che il sito usa già quando compare il logo |
+| La M | piastre arancioni vicine unite in una forma sola, anche sullo spigolo davanti; i bordi verso le tessere nere e verso il fuori restano rientrati di metà fuga |
+| Asta della M | 0,955 del passo, cioè il 31,8% della larghezza di una faccia (B3: 41,5%, ma non si può fare sul cubo 3×3) |
+| Proiezione | ortografica lungo (1, 1, 1): x schermo = (x − z)/√2, y schermo = (2y − x − z)/√6 |
+| Matrice | 512 × 512, il cubo alto il 75% del lato e centrato |
 
 ## 2. Colori
 
-| Nome | HEX | RGB | Dove |
-|---|---|---|---|
-| Arancione | `#FF5A1F` | 255 90 31 | la M, sempre; è l'arancione del sito |
-| Nero | `#000000` | 0 0 0 | tessere su fondo chiaro, testo |
-| Bianco | `#FFFFFF` | 255 255 255 | fondo, tessere su fondo nero |
-| Avorio | `#F8F5EF` | 248 245 239 | fondo del sito |
+| Nome | HEX | Dove |
+|---|---|---|
+| Arancione | `#FF5A1F` | la M, sempre; è l'arancione del sito |
+| Nero | `#000000` | tessere su fondo chiaro, testo |
+| Bianco | `#FFFFFF` | fondo, tessere su fondo nero |
+| Avorio | `#F8F5EF` | fondo del sito |
 
-La M resta arancione anche sul fondo nero; sul nero le tessere diventano bianche. Il logo non usa altri colori.
+La M resta arancione anche sul nero; sul nero le tessere diventano bianche.
 
 ## 3. Logo orizzontale (simbolo + «Mana» / «GROUP»)
 
 | Voce | Valore |
 |---|---|
-| Carattere | Figtree (il carattere del sito), testo convertito in tracciati |
-| «Mana» | Figtree Bold 700, corpo 280 px nel file, crenatura a coppie: M–a −44, a–n −30, n–a −12 (millesimi di em) |
+| Carattere | Figtree, testo convertito in tracciati |
+| «Mana» | Figtree Bold 700, corpo 280 px nel file, crenatura a coppie M–a −44, a–n −30, n–a −12 (millesimi di em) |
 | «GROUP» | Figtree SemiBold 600, corpo 84 px (30% di «Mana»), spaziatura +220 |
-| Allineamento | il bordo della G coincide con quello della M; fra la linea di base di «Mana» e la cima delle maiuscole di «GROUP» restano 2 u |
-| Area di rispetto | almeno 4 u libere su tutti e quattro i lati e fra simbolo e nome |
+| Simbolo | alto 385,5 px nel file da 1211 × 550 |
+| Area di rispetto | almeno l'altezza di una tessera su tutti i lati |
 
-Nel sito il logo va messo come SVG (`svg/mana-logo-trasparente.svg` o `mana-logo-chiaro.svg`). Non va riscritto in HTML con il font: la crenatura è disegnata a mano.
+Nel sito si usa il file SVG, non il font: la crenatura è disegnata a mano.
 
-## 3b. Firma «cubo + ana»: provata e messa da parte
+## 4. Misure minime e favicon
 
-Il 13/12 abbiamo provato a far diventare il cubo la M di «Mana», cioè cubo + «ana», in più versioni: l'ultima aveva la M arancione alta come la M maiuscola e GROUP sotto «ana». Lo stesso giorno Lorenzo ha deciso di tenere per ora la firma classica della sezione 3, senza sostituire la M. Le prove sono nel vault, in `raw/design/2026-12-13-logo-rubik-b3-firma-*`, se si vuole riprenderle.
-
-## 4. Misure minime
-
-- **Simbolo:** 24 px di lato con il disegno normale. Sotto i 24 px si usano i favicon disegnati a pixel: `favicon/favicon-16.*` per 16 px e `favicon/favicon.svg` / `favicon-32.png` per 32 px.
-- **Logo orizzontale:** 120 px di larghezza (sotto, «GROUP» non si legge più).
+- **Simbolo:** almeno 48 px. Sotto, le fughe al 4,5% scendono sotto il pixel e le tessere nere si fondono.
+- **Favicon 32 e 16 px:** sono disegnati a pixel, con fughe più larghe (`favicon/favicon.svg`, `favicon-16.svg`). Hanno la stessa disposizione del simbolo, semplificata; nella rivelazione non compaiono.
+- **Logo orizzontale:** almeno 160 px di larghezza.
 
 ## 5. Cosa non fare
 
 - Non cambiare l'arancione e non scurirlo.
+- Non allargare le aste della M né cambiare la griglia: il cubo del sito non potrebbe mostrarle.
 - Non aggiungere ombre, sfumature, riflessi o contorni al logo piatto.
 - Non ruotare il cubo e non cambiare la prospettiva.
-- Non staccare la M in un altro colore.
-- Non usare i favicon a pixel sopra i 32 px, né il simbolo normale sotto i 24 px.
-- Non mettere il logo su foto o fondi con poco contrasto. Si usa su bianco, su avorio o su nero.
-- Non ricomporre «Mana / GROUP» con il font: si usa il file.
+- Non usare il simbolo sotto i 48 px: si usano i favicon.
+- Non ricomporre «Mana / GROUP» con il font.
 
 ## 6. File e uso
 
 | File | Uso |
 |---|---|
-| `svg/mana-simbolo-chiaro.svg` | simbolo su bianco (con fondo) |
-| `svg/mana-simbolo-trasparente.svg` | simbolo senza fondo, per fondi chiari (le fughe prendono il colore del fondo) |
-| `svg/mana-simbolo-scuro.svg` | simbolo su nero |
-| `svg/mana-simbolo-mono-nero.svg` / `-mono-bianco.svg` | a un colore: timbri, incisioni, documenti in bianco e nero |
+| `svg/mana-simbolo-avorio.svg` | simbolo sul fondo del sito |
+| `svg/mana-simbolo-chiaro.svg` / `-trasparente.svg` / `-scuro.svg` | su bianco, senza fondo, su nero |
+| `svg/mana-simbolo-mono-nero.svg` / `-mono-bianco.svg` | a un colore (vedi punti deboli) |
 | `svg/mana-logo-chiaro.svg` / `-scuro.svg` / `-trasparente.svg` | logo orizzontale |
-| `svg/mana-icona-app.svg` | icona su quadrato bianco con angoli r 112 su 512 |
-| `svg/mana-profilo.svg`, `png/mana-profilo-1024.png`, `-400.png` | foto profilo (LinkedIn, Instagram): progettata per il ritaglio circolare |
-| `favicon/favicon.svg` | favicon vettoriale (griglia 32 px) |
-| `favicon/favicon.ico` | 16, 32 e 48 px insieme, per i browser vecchi |
-| `favicon/favicon-16.png`, `-32.png`, `-48.png` | favicon PNG (16 e 32 disegnati a pixel, 48 dal simbolo) |
-| `favicon/apple-touch-icon.png` | 180 px, iPhone (iOS arrotonda da solo) |
-| `favicon/icon-192.png`, `icon-512.png` | manifest web (`purpose: any`) |
-| `favicon/icon-maskable-512.png` | manifest web (`purpose: maskable`), simbolo all'86% |
-| `png/mana-anteprima-social-1200x630.png` | anteprima quando si condivide un link (og:image), logo su avorio |
-| `png/*-1024.png`, `png/*-2452.png` | PNG grandi per documenti e presentazioni |
+| `svg/mana-icona-app.svg` | quadrato bianco con angoli r 112 su 512 |
+| `svg/mana-profilo.svg`, `png/mana-profilo-1024.png`, `-400.png` | foto profilo, sicura per il ritaglio circolare |
+| `favicon/favicon.svg`, `favicon.ico`, `favicon-16/32/48.png` | favicon (16 e 32 disegnati a pixel) |
+| `favicon/apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png` | iPhone e manifest web |
+| `png/mana-anteprima-social-1200x630.png` | og:image, logo su avorio |
+| `png/mana-cubo-sito-posa-finale-900.png` | il render del cubo 3D nella posa finale, a luci spente: deve coincidere con il simbolo |
+| `png/mana-cubo-sito-luci-accese-900.png` | lo stesso con le luci: mostra perché vanno spente |
+| `3d/scena-posa-finale.html` | la scena three.js dei render (parametri nell'indirizzo: `schema=intere&fuga=0.045&fondo=avorio&luce=0&unita=1`; serve una copia di three in `./three`) |
 
 Nel `<head>` del sito:
 
@@ -100,34 +91,21 @@ Nel `<head>` del sito:
 <meta property="og:image" content="https://managroup.ai/mana-anteprima-social-1200x630.png">
 ```
 
-## 7. Il cubo del sito che diventa il logo
+## 7. La rivelazione sul sito
 
-Idea di Lorenzo del 13/12: alla fine dell'animazione della home, il cubo 3D non porta più il logo stampato sulla faccia davanti, **diventa lui il logo**.
-Riferimento: la prova 3D `raw/design/2026-12-13-logo-rubik-b3-prova-3d-v1.html`, anche come artefatto. È fuori dal sito, e decidere se e come metterla nel sito spetta a Simona.
+Il cubo di lacca del sito è già un 3×3×3, quindi non deve ricomporsi: alla fine gira fino alla posa del simbolo.
+- **Camera:** ortografica, lungo la diagonale del cubo (imbardata 45°, beccheggio `asin(1/√3)` ≈ 35,264°).
+- **Piastre:** 0,955 del passo, come oggi (`TESSERA_AL_LOGO`); cubetti 0,985 (`CUBETTO_AL_LOGO`).
+- **Colori delle piastre:** sopra tutte nere; davanti la M arancione e le otto tessere sotto la V nere, nella disposizione della sezione 1.
+- **La M unita:** sui cubetti della M la piastra arancione arriva al bordo del cubetto dal lato dove c'è un'altra piastra arancione (anche sullo spigolo davanti). Resta solo la fessura vera tra i cubetti, sottile come un capello.
+- **Corpi dei cubetti:** alla fine diventano del colore del fondo (avorio), perché sono le fughe del logo.
+- **Luci:** alla fine si spengono, oppure i materiali passano a colori piatti. Con le luci accese la faccia di destra diventa color ruggine (vedi `png/mana-cubo-sito-luci-accese-900.png`).
+- **Fondo:** avorio #F8F5EF.
 
-Sequenza della prova (9,6 s):
-1. **0–6 s:** il cubo nero laccato 3×3×3 gira e fa qualche mossa, poi le disfa (si risolve).
-2. **6,0–7,5 s:** i 27 cubetti si ricompongono in un 2×2×2 di 8 cubetti. Deve sembrare un oggetto che si riorganizza, non uno stacco.
-3. **7,45–9,46 s:** il cubo ruota fino alla posa esatta del simbolo, e la camera passa da prospettiva a **ortografica**:
-   - imbardata 45° (`Math.PI / 4`);
-   - beccheggio `asin(1/√3)` ≈ 35,264°;
-   - si guarda lungo la diagonale del cubo, così la sagoma coincide con il disegno 2D;
-   - il cubo scende di 4,5/512 del lato, la stessa correzione ottica del simbolo.
-4. **7,5–9,4 s:**
-   - la **M è stampata sulle facce come una forma unica**, non adesiva per adesivo, così la V resta;
-   - i corpi dei cubetti passano dal nero laccato al **bianco**, perché sono le fughe bianche del logo;
-   - le luci e i riflessi si spengono, così alla fine i colori sono esattamente quelli del logo (#FF5A1F, #000000, #FFFFFF).
-
-Valori della prova: lacca `#111113`, ruvidità 0,178, metallicità 0,07; raggio degli spigoli 0,071 del cubetto.
-
-Da correggere prima di portarla nel sito:
-- **Fondo finale:** la prova passa dall'avorio al bianco puro. Nel sito deve restare **avorio #F8F5EF**, e le fughe del cubo devono essere avorio, non bianche.
-- **Arancione sotto le luci:** a metà sequenza diventa color ruggine. Nel sito l'arancione deve restare #FF5A1F anche quando è illuminato, per esempio con un'emissione o con un materiale che non lo scurisce.
-
-Alternativa scartata: tenere il 3×3×3 e stampare la M su facce 3×3 (nove tessere sopra). È simile al logo ma non uguale. Si vede nella tavola B3, sezione «Il cubo sul sito».
+Come e quando metterlo nel sito lo decide Simona.
 
 ## 8. Punti ancora deboli
 
-- **Favicon 16 px:** è affollato, le quattro tessere diventano crocette. Si legge ma non è pulito.
-- **Arancione ruggine e fondo bianco nella prova 3D:** vedi sopra.
-- **Immagini fisse del cubo 2×2:** nella tavola ogni adesivo è un quadrato intero, quindi la M perde la V. La regola giusta è quella della prova 3D: M stampata come forma unica.
+- **Piccole misure:** con la fuga al 4,5% il simbolo regge solo da 48 px in su; sotto servono i favicon a pixel, che hanno fughe più larghe.
+- **A un colore:** con la M nera come le tessere, il cubo diventa quasi una sagoma nera con linee sottili. Va usato solo dove il colore è proprio impossibile.
+- **Fessure nel cubo 3D:** nel cubo vero la M ha le fessure tra i cubetti, che nel logo piatto non ci sono. Con cubetti a 0,985 sono un capello. Se si vede troppo, alla fine i cubetti possono toccarsi (1,0).
