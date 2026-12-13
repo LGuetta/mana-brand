@@ -64,6 +64,23 @@ Idea di Lorenzo del 13/12: il cubo diventa la M di «Mana», e il nome si legge 
 
 Il mio parere: la 2 è la più riuscita. Chi non conosce Mana la legge comunque meglio nella firma classica, dove il nome è scritto per intero. Può servire tenerle tutte e due: la classica dove il nome deve essere chiaro (documenti, prima volta), «cubo + ana» dove il marchio è già conosciuto (sito, social). Non è ancora una scelta.
 
+### 3c. Il cubo come M maiuscola (prova del 13/12, da scegliere)
+
+Richiesta di Lorenzo: il cubo deve fare la M maiuscola, cioè stare a «ana» come la M di Figtree sta a «ana» nella parola «Mana». La base è la firma 2, con «GROUP» centrato sotto. Le misure vengono dal file del carattere: Figtree 700 ha l'altezza delle maiuscole a 700 e l'altezza della x a 500, quindi il rapporto è 1,40.
+
+| Versione | Cubo sopra la linea di base | Punta sotto la linea | File |
+|---|---|---|---|
+| Esatta | 700 (come la M) | 12 | `firma-cubo-m/maiuscola/mana-firma-maiuscola-esatta-*` |
+| Ottica +5% | 735 | 12,6 | `…-ottica-*` |
+| Ottica +15% | 805 | 13,8 | `…-ottica-forte-*` |
+
+- **Spazio cubo–a:** 62, uguale a M–a in «Mana»: spalla destra della M 76, più spalla della a 30, meno la crenatura 44.
+- **«ana»:** Figtree 700, con crenatura a–n −30 e n–a −12.
+- **«GROUP»:** Figtree 600 al 28%, spaziatura +320, centrato sotto tutta la parola.
+- **Punta in basso:** il cubo ha una punta in basso, che scende un poco sotto la linea di base come la punta di una V o la pancia di una «o». Se fosse appoggiata esattamente sulla linea, il cubo sembrerebbe sollevato.
+
+Cosa si vede: nella versione esatta il cubo è alto quanto la M, eppure sembra più piccolo. Il motivo è che l'occhio legge come lettera la M arancione, non il cubo intero. La M arancione occupa circa il 58% dell'altezza del cubo (413 su 712), quindi è più bassa di «ana» (500). Con +5% la differenza si vede appena; con +15% il cubo comincia a pesare quanto «ana». Per una M arancione davvero «maiuscola» bisognerebbe ridisegnare il simbolo con le facce più alte, cioè cambiare il logo e non solo la firma.
+
 ## 4. Misure minime
 
 - **Simbolo:** 24 px di lato con il disegno normale. Sotto i 24 px si usano i favicon disegnati a pixel: `favicon/favicon-16.*` per 16 px e `favicon/favicon.svg` / `favicon-32.png` per 32 px.
@@ -99,6 +116,7 @@ Il mio parere: la 2 è la più riuscita. Chi non conosce Mana la legge comunque 
 | `png/mana-anteprima-social-1200x630.png` | anteprima quando si condivide un link (og:image), logo su avorio |
 | `png/*-1024.png`, `png/*-2452.png` | PNG grandi per documenti e presentazioni |
 | `firma-cubo-m/mana-firma-m-{1,2,3}-{chiaro,scuro,trasparente}.svg/.png` | firma «cubo + ana», in prova (sezione 3b) |
+| `firma-cubo-m/maiuscola/mana-firma-maiuscola-{esatta,ottica,ottica-forte}-{chiaro,scuro,trasparente}.svg/.png` | il cubo come M maiuscola, in prova (sezione 3c) |
 
 Nel `<head>` del sito:
 
