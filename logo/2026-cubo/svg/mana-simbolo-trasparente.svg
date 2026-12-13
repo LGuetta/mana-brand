@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="512" height="512" viewBox="0 0 512 512">
+  <title>Mana Group · Simbolo su bianco</title>
+  <g transform="matrix(5.1961524227 0 0 3 256 260.5)">
+    <path fill="#000000" d="M0 -64 13 -51 0 -38 -13 -51Z
+        M-17 -47 -4 -34 -17 -21 -30 -34Z
+        M17 -47 30 -34 17 -21 4 -34Z
+        M0 -30 13 -17 0 -4 -13 -17Z"/>
+    <path fill="#ff5a1f" d="M-32.5 -28.5 0 4 32.5 -28.5V31.5L19 45V11L0 30 -19 11V45L-32.5 31.5Z"/>
+    <path fill="#000000" d="M-15 23 -2 36V62L-15 49Z M15 23 2 36V62L15 49Z"/>
+  </g>
+</svg>

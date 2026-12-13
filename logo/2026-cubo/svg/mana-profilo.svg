@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Mana Group · Profilo</title>
+  <rect width="1024" height="1024" fill="#ffffff"/>
+  <g transform="matrix(11.2583302492 0 0 6.5 512 518.5)">
+    <path fill="#000000" d="M0 -64 13 -51 0 -38 -13 -51Z
+        M-17 -47 -4 -34 -17 -21 -30 -34Z
+        M17 -47 30 -34 17 -21 4 -34Z
+        M0 -30 13 -17 0 -4 -13 -17Z"/>
+    <path fill="#ff5a1f" d="M-32.5 -28.5 0 4 32.5 -28.5V31.5L19 45V11L0 30 -19 11V45L-32.5 31.5Z"/>
+    <path fill="#000000" d="M-15 23 -2 36V62L-15 49Z M15 23 2 36V62L15 49Z"/>
+  </g>
+</svg>
